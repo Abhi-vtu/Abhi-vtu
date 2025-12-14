@@ -29,8 +29,8 @@
 ---
 
 ### 📫 Connect With Me
-- 💼 LinkedIn: *add your link here*  
-- 📧 Email: *add your email here*  
+- 💼 LinkedIn: *https://www.linkedin.com/in/abhishek-s-b78b85260*
+- 📧 Email: *abhisheksmd1@gmail.com*  
 
 ---
 
